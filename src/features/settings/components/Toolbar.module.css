@@ -1,0 +1,90 @@
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 16px;
+  flex: 1;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.region {
+  width: 230px;
+}
+
+.seed {
+  width: 200px;
+}
+
+.average {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+}
+
+.range {
+  width: 80px;
+}
+
+.number {
+  width: 56px;
+  text-align: center;
+}
+
+.views {
+  margin-left: auto;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .toolbar {
+    flex-wrap: nowrap;
+    min-width: 0;
+    gap: 12px;
+  }
+
+  .field:has(.seed) {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .region {
+    width: 216px;
+  }
+
+  .seed {
+    width: 100%;
+  }
+
+  .range {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .field,
+  .region,
+  .seed {
+    width: 100%;
+  }
+
+  .range {
+    flex: 1;
+  }
+
+  .views {
+    margin-left: 0;
+  }
+}
