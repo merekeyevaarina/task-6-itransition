@@ -1,0 +1,262 @@
+{
+  "genres": [
+    "Action",
+    "Abenteuer",
+    "Animation",
+    "Komödie",
+    "Krimi",
+    "Drama",
+    "Fantasy",
+    "Historienfilm",
+    "Horror",
+    "Mystery",
+    "Liebesfilm",
+    "Science-Fiction",
+    "Thriller",
+    "Western"
+  ],
+  "titles": [
+    {
+      "patterns": [
+        "Der {adjective}e {noun}",
+        "Der {noun} von {city}"
+      ],
+      "words": {
+        "adjective": [
+          "letzt",
+          "still",
+          "verloren",
+          "verborgen",
+          "vergessen",
+          "einsam",
+          "ewig",
+          "fern",
+          "heimlich",
+          "endlos",
+          "gefährlich",
+          "vergangen",
+          "rätselhaft",
+          "unsichtbar",
+          "zerbrochen",
+          "golden",
+          "schwarz",
+          "wild",
+          "tief",
+          "neu"
+        ],
+        "noun": [
+          "Sturm",
+          "Winter",
+          "Garten",
+          "Zeuge",
+          "Fluch",
+          "Schatten",
+          "Brief",
+          "Himmel",
+          "Regen",
+          "Sommer",
+          "Wald",
+          "Traum",
+          "Spiegel",
+          "Turm",
+          "Plan",
+          "Abschied",
+          "Verdacht",
+          "Weg",
+          "Morgen",
+          "Verrat"
+        ]
+      }
+    },
+    {
+      "patterns": [
+        "Die {adjective}e {noun}",
+        "Die {noun} von {city}"
+      ],
+      "words": {
+        "adjective": [
+          "letzt",
+          "still",
+          "verloren",
+          "verborgen",
+          "vergessen",
+          "einsam",
+          "ewig",
+          "fern",
+          "heimlich",
+          "endlos",
+          "gefährlich",
+          "vergangen",
+          "rätselhaft",
+          "unsichtbar",
+          "zerbrochen",
+          "golden",
+          "schwarz",
+          "wild",
+          "tief",
+          "neu"
+        ],
+        "noun": [
+          "Nacht",
+          "Stadt",
+          "Reise",
+          "Spur",
+          "Stimme",
+          "Insel",
+          "Brücke",
+          "Wahrheit",
+          "Sehnsucht",
+          "Grenze",
+          "Flucht",
+          "Rache",
+          "Melodie",
+          "Krone",
+          "Küste",
+          "Lüge",
+          "Rückkehr",
+          "Jagd",
+          "Gefahr",
+          "Hoffnung"
+        ]
+      }
+    },
+    {
+      "patterns": [
+        "Das {adjective}e {noun}",
+        "Das {noun} von {city}"
+      ],
+      "words": {
+        "adjective": [
+          "letzt",
+          "still",
+          "verloren",
+          "verborgen",
+          "vergessen",
+          "einsam",
+          "kalt",
+          "fern",
+          "heimlich",
+          "endlos",
+          "gefährlich",
+          "vergangen",
+          "rätselhaft",
+          "unsichtbar",
+          "zerbrochen",
+          "golden",
+          "schwarz",
+          "wild",
+          "tief",
+          "neu"
+        ],
+        "noun": [
+          "Haus",
+          "Versprechen",
+          "Geheimnis",
+          "Signal",
+          "Schweigen",
+          "Feuer",
+          "Erbe",
+          "Lied",
+          "Meer",
+          "Licht",
+          "Schicksal",
+          "Zeichen",
+          "Ufer",
+          "Opfer",
+          "Bild",
+          "Spiel",
+          "Rätsel",
+          "Land",
+          "Tor",
+          "Testament"
+        ]
+      }
+    },
+    {
+      "patterns": [
+        "Die Akte {name}",
+        "Familie {name}",
+        "{plural} über {city}",
+        "Die Nacht der {adjective}en {plural}"
+      ],
+      "words": {
+        "plural": [
+          "Wölfe",
+          "Schatten",
+          "Engel",
+          "Götter",
+          "Raben",
+          "Stürme",
+          "Könige",
+          "Jäger",
+          "Träumer",
+          "Krähen",
+          "Helden",
+          "Geister",
+          "Schwestern",
+          "Brüder",
+          "Rebellen",
+          "Falken"
+        ],
+        "adjective": [
+          "letzt",
+          "still",
+          "verloren",
+          "verborgen",
+          "vergessen",
+          "einsam",
+          "ewig",
+          "fern",
+          "heimlich",
+          "wild",
+          "golden",
+          "schwarz"
+        ]
+      }
+    }
+  ],
+  "reviews": [
+    [
+      "Ich hatte wenig erwartet und wurde angenehm überrascht.",
+      "Das ist ein Film, der noch tagelang nachwirkt.",
+      "Der Anfang lässt sich Zeit, aber das Warten lohnt sich.",
+      "Schon die erste Einstellung zeigt, wohin die Reise geht.",
+      "Ich habe ihn an einem Wochenende gleich zweimal gesehen.",
+      "Der Trailer wird diesem Film nicht gerecht.",
+      "Ein solider Kinoabend, nicht mehr und nicht weniger.",
+      "Die Idee klingt bekannt, die Umsetzung wirkt trotzdem frisch.",
+      "Eine Freundin hat mich überredet, und zum Glück.",
+      "So selbstbewusst erzählt sieht man selten etwas.",
+      "Ich hatte Gemischtes gelesen und blieb deshalb vorsichtig.",
+      "Damit hatte ich wirklich nicht gerechnet."
+    ],
+    [
+      "{actor} trägt jede Szene mit großer Überzeugung.",
+      "Die Kameraarbeit ist wunderschön, besonders bei Nacht.",
+      "Das Drehbuch lässt den Figuren Raum zum Atmen.",
+      "{actor} war noch nie so gut wie hier.",
+      "Die Musik baut Spannung auf, ohne sich aufzudrängen.",
+      "In der Mitte zieht sich die Handlung ein wenig.",
+      "Die Dialoge sind pointiert und oft sehr witzig.",
+      "Auch die Nebenrollen bleiben neben {actor} im Gedächtnis.",
+      "Der Schnitt hält die Geschichte in flottem Tempo.",
+      "{actor} gewinnt einer vertrauten Rolle Neues ab.",
+      "Jeder Schauplatz wirkt belebt und glaubwürdig.",
+      "Am stärksten ist der Film in den leisen Momenten."
+    ],
+    [
+      "Ich kann ihn meinen Freunden guten Gewissens empfehlen.",
+      "Allein das Ende ist den Eintritt wert.",
+      "Am besten schaut man ihn auf der größten Leinwand.",
+      "Er ist nicht perfekt, hat aber viel Herz.",
+      "Ich hoffe jetzt schon auf eine Fortsetzung.",
+      "Fans des Genres werden sich sofort wohlfühlen.",
+      "An einem ruhigen Abend sollte man ihm eine Chance geben.",
+      "Beim Verlassen des Kinos dachte ich noch an die letzte Szene.",
+      "Ich würde ihn ohne Zögern noch einmal ansehen.",
+      "Nehmt jemanden mit, der danach gern diskutiert.",
+      "Keine Minute der Laufzeit ist verschenkt.",
+      "Für mich gehört er zu den besseren Filmen des Jahres."
+    ]
+  ]
+}

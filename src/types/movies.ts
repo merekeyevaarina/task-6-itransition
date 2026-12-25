@@ -1,0 +1,33 @@
+import type { Locale } from "@/types/locales";
+
+export type Review = {
+  author: string;
+  text: string;
+};
+
+export type MovieCore = {
+  title: string;
+  actors: string[];
+  year: number;
+  genre: string;
+};
+
+export type Movie = MovieCore & {
+  index: number;
+  likes: number;
+  reviews: Review[];
+  trailerSeed: string;
+};
+
+export type MovieQuery = {
+  locale: Locale;
+  seed: string;
+  page: number;
+  likes: number;
+  reviews: number;
+};
+
+export type MovieBatch = {
+  page: number;
+  movies: Movie[];
+};
