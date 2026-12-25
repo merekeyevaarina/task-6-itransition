@@ -31,3 +31,11 @@ export type MovieBatch = {
   page: number;
   movies: Movie[];
 };
+
+export type MovieFilters = Omit<MovieQuery, "page">;
+
+export type PageResult = {
+  key: string;
+  movies: Movie[];
+  failed: boolean;
+};
