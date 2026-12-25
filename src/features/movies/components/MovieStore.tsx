@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { Clapperboard } from "lucide-react";
 import { Toolbar } from "@/features/settings/components/Toolbar";
 import { useSettings } from "@/features/settings/hooks/useSettings";
+import { MovieCatalog } from "./MovieCatalog";
 import styles from "./MovieStore.module.css";
 
 export function MovieStore() {
@@ -14,12 +15,15 @@ export function MovieStore() {
   }, [settings.locale]);
 
   return (
-    <header className={styles.header}>
-      <div className={styles.brand}>
-        <Clapperboard size={28} />
-        <span className={styles.name}>Movie Store</span>
-      </div>
-      <Toolbar settings={settings} onChange={updateSetting} />
-    </header>
+    <>
+      <header className={styles.header}>
+        <div className={styles.brand}>
+          <Clapperboard size={28} />
+          <span className={styles.name}>Movie Store</span>
+        </div>
+        <Toolbar settings={settings} onChange={updateSetting} />
+      </header>
+      <MovieCatalog settings={settings} />
+    </>
   );
 }
