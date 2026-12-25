@@ -7,5 +7,21 @@
   "reviews": "Reviews",
   "view": "View",
   "tableView": "Table view",
-  "galleryView": "Gallery view"
+  "galleryView": "Gallery view",
+  "number": "#",
+  "title": "Title",
+  "actors": "Actors",
+  "year": "Year",
+  "genre": "Genre",
+  "details": "Details",
+  "hideDetails": "Hide details",
+  "play": "Play trailer",
+  "trailerSoon": "Trailers are coming soon",
+  "noReviews": "No reviews yet",
+  "previous": "Previous",
+  "next": "Next",
+  "page": "Page",
+  "loading": "Loading",
+  "loadError": "Could not load movies",
+  "retry": "Try again"
 }

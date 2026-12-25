@@ -7,5 +7,21 @@
   "reviews": "Rezensionen",
   "view": "Ansicht",
   "tableView": "Tabellenansicht",
-  "galleryView": "Galerieansicht"
+  "galleryView": "Galerieansicht",
+  "number": "Nr.",
+  "title": "Titel",
+  "actors": "Besetzung",
+  "year": "Jahr",
+  "genre": "Genre",
+  "details": "Details",
+  "hideDetails": "Details ausblenden",
+  "play": "Trailer abspielen",
+  "trailerSoon": "Trailer folgen bald",
+  "noReviews": "Noch keine Rezensionen",
+  "previous": "Zurück",
+  "next": "Weiter",
+  "page": "Seite",
+  "loading": "Wird geladen",
+  "loadError": "Filme konnten nicht geladen werden",
+  "retry": "Erneut versuchen"
 }

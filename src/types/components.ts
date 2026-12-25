@@ -1,4 +1,5 @@
 import type { Locale, UiStrings } from "@/types/locales";
+import type { Movie, MovieFilters } from "@/types/movies";
 import type { Settings, ViewMode } from "@/types/settings";
 
 export type ToolbarProps = {
@@ -39,4 +40,37 @@ export type FieldProps = {
   htmlFor?: string;
   className?: string;
   children: React.ReactNode;
+};
+
+export type MovieCatalogProps = {
+  settings: Settings;
+};
+
+export type MovieViewProps = {
+  filters: MovieFilters;
+};
+
+export type MovieItemProps = {
+  movie: Movie;
+  text: UiStrings;
+};
+
+export type TrailerPosterProps = MovieItemProps;
+
+export type MovieTableProps = {
+  movies: Movie[];
+  text: UiStrings;
+};
+
+export type PaginationProps = {
+  page: number;
+  text: UiStrings;
+  onChange: (page: number) => void;
+};
+
+export type LoadStatusProps = {
+  loading: boolean;
+  failed: boolean;
+  text: UiStrings;
+  onRetry: () => void;
 };
