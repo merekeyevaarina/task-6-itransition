@@ -23,10 +23,13 @@ export function playTrailer(
 
   async function run(): Promise<void> {
     const [videos] = await Promise.all([
-      loadVideos(trailer.scenes.map((scene) => scene.shot), controller.signal),
+      loadVideos(trailer.scenes.map((scene) => scene.shot), controller.signal).then((loaded) => {
+        cleanup = () => releaseVideos(loaded);
+        if (controller.signal.aborted) cleanup();
+        return loaded;
+      }),
       loadFonts(trailer),
     ]);
-    cleanup = () => releaseVideos(videos);
     if (controller.signal.aborted) return cleanup();
 
     const render = createRenderer(canvas, trailer, videos);
