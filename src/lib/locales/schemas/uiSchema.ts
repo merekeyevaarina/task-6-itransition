@@ -4,6 +4,8 @@ const label = z.string().min(1);
 
 export const uiSchema = z.object({
   regionName: label,
+  appName: label,
+  appDescription: label,
   region: label,
   seed: label,
   randomSeed: label,

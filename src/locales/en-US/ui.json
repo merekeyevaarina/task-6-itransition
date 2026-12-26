@@ -1,5 +1,7 @@
 {
   "regionName": "English (USA)",
+  "appName": "Movie Store",
+  "appDescription": "Random movies and cinematic trailers generated from a seed",
   "region": "Region",
   "seed": "Seed",
   "randomSeed": "Random seed",

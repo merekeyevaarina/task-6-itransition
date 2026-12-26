@@ -11,17 +11,19 @@ import styles from "./MovieStore.module.css";
 
 export function MovieStore({ locales }: MovieStoreProps) {
   const { settings, updateSetting } = useSettings();
+  const { appName } = locales[settings.locale];
 
   useEffect(() => {
     document.documentElement.lang = settings.locale;
-  }, [settings.locale]);
+    document.title = appName;
+  }, [settings.locale, appName]);
 
   return (
     <LocalesProvider locales={locales}>
       <header className={styles.header}>
         <div className={styles.brand}>
           <Clapperboard size={28} />
-          <span className={styles.name}>Movie Store</span>
+          <span className={styles.name}>{appName}</span>
         </div>
         <Toolbar settings={settings} onChange={updateSetting} />
       </header>

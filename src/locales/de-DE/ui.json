@@ -1,5 +1,7 @@
 {
   "regionName": "Deutsch (Deutschland)",
+  "appName": "Filmshop",
+  "appDescription": "Zufällige Filme und Kinotrailer, erzeugt aus einem Seed",
   "region": "Region",
   "seed": "Seed",
   "randomSeed": "Zufälliger Seed",
