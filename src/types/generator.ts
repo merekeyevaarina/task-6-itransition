@@ -1,5 +1,7 @@
 import type { Faker } from "@faker-js/faker";
 import type { PRNG } from "seedrandom";
+import type { z } from "zod";
+import type { movieDictionarySchema } from "@/lib/locales/schemas/movieDictionarySchema";
 
 export type Random = PRNG;
 
@@ -8,11 +10,9 @@ export type TitleGroup = {
   words: Partial<Record<string, string[]>>;
 };
 
-export type MovieDictionary = {
-  genres: string[];
-  titles: TitleGroup[];
-  reviews: string[][];
-};
+export type MovieDictionary = z.infer<typeof movieDictionarySchema>;
+
+export type Genre = MovieDictionary["genres"][number];
 
 export type LocaleData = {
   faker: Faker;

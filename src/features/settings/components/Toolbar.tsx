@@ -1,7 +1,7 @@
 "use client";
 
 import { Heart, MessageSquare } from "lucide-react";
-import { locales } from "@/locales";
+import { useUiStrings } from "../context/LocalesProvider";
 import type { ToolbarProps } from "@/types/components";
 import { AverageInput } from "./AverageInput";
 import { RegionSelect } from "./RegionSelect";
@@ -10,7 +10,7 @@ import { ViewSwitch } from "./ViewSwitch";
 import styles from "./Toolbar.module.css";
 
 export function Toolbar({ settings, onChange }: ToolbarProps) {
-  const text = locales[settings.locale];
+  const text = useUiStrings(settings.locale);
 
   return (
     <div className={styles.toolbar} role="toolbar">

@@ -1,6 +1,8 @@
-import type { locales } from "@/locales";
-import type enUS from "@/locales/en-US/ui.json";
+import type { z } from "zod";
+import type { uiSchema } from "@/lib/locales/schemas/uiSchema";
 
-export type UiStrings = typeof enUS;
+export type UiStrings = z.infer<typeof uiSchema>;
 
-export type Locale = keyof typeof locales;
+export type Locale = string;
+
+export type UiLocales = Record<Locale, UiStrings>;

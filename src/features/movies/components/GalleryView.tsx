@@ -1,6 +1,6 @@
 "use client";
 
-import { locales } from "@/locales";
+import { useUiStrings } from "@/features/settings/context/LocalesProvider";
 import type { MovieViewProps } from "@/types/components";
 import { useInfiniteMovies } from "../hooks/useInfiniteMovies";
 import { useScrollEnd } from "../hooks/useScrollEnd";
@@ -11,7 +11,7 @@ import styles from "./Movies.module.css";
 export function GalleryView({ filters }: MovieViewProps) {
   const { movies, loading, failed, loadMore, retry } = useInfiniteMovies(filters);
   const end = useScrollEnd(!loading && !failed, loadMore);
-  const text = locales[filters.locale];
+  const text = useUiStrings(filters.locale);
 
   return (
     <>

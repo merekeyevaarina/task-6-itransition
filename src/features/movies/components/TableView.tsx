@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { scrollToTop } from "@/lib/utils/scrollToTop";
-import { locales } from "@/locales";
+import { useUiStrings } from "@/features/settings/context/LocalesProvider";
 import type { MovieViewProps } from "@/types/components";
 import { useMoviePage } from "../hooks/useMoviePage";
 import { LoadStatus } from "./LoadStatus";
@@ -12,7 +12,7 @@ import { PageSwitcher } from "./PageSwitcher";
 export function TableView({ filters }: MovieViewProps) {
   const [page, setPage] = useState(1);
   const { movies, loading, failed, retry } = useMoviePage(filters, page);
-  const text = locales[filters.locale];
+  const text = useUiStrings(filters.locale);
 
   function changePage(next: number) {
     setPage(next);

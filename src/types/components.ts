@@ -1,6 +1,14 @@
-import type { Locale, UiStrings } from "@/types/locales";
+import type { Locale, UiLocales, UiStrings } from "@/types/locales";
 import type { Movie, MovieFilters } from "@/types/movies";
 import type { Settings, ViewMode } from "@/types/settings";
+
+export type MovieStoreProps = {
+  locales: UiLocales;
+};
+
+export type LocalesProviderProps = MovieStoreProps & {
+  children: React.ReactNode;
+};
 
 export type ToolbarProps = {
   settings: Settings;

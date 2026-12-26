@@ -1,19 +1,160 @@
 {
+  "fakerLocale": "en_US",
   "genres": [
-    "Action",
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Crime",
-    "Drama",
-    "Fantasy",
-    "Historical",
-    "Horror",
-    "Mystery",
-    "Romance",
-    "Science Fiction",
-    "Thriller",
-    "Western"
+    {
+      "name": "Action",
+      "themes": [
+        "car",
+        "fire",
+        "city",
+        "mountain",
+        "technology",
+        "night"
+      ]
+    },
+    {
+      "name": "Adventure",
+      "themes": [
+        "mountain",
+        "desert",
+        "ocean",
+        "forest",
+        "horse",
+        "rain"
+      ]
+    },
+    {
+      "name": "Animation",
+      "themes": [
+        "space",
+        "technology",
+        "ocean",
+        "forest",
+        "desert",
+        "party"
+      ]
+    },
+    {
+      "name": "Comedy",
+      "themes": [
+        "party",
+        "people",
+        "couple",
+        "city",
+        "ocean",
+        "horse"
+      ]
+    },
+    {
+      "name": "Crime",
+      "themes": [
+        "night",
+        "city",
+        "car",
+        "rain",
+        "people",
+        "fog"
+      ]
+    },
+    {
+      "name": "Drama",
+      "themes": [
+        "people",
+        "rain",
+        "couple",
+        "city",
+        "ocean",
+        "night"
+      ]
+    },
+    {
+      "name": "Fantasy",
+      "themes": [
+        "forest",
+        "fog",
+        "space",
+        "mountain",
+        "fire",
+        "horse"
+      ]
+    },
+    {
+      "name": "Historical",
+      "themes": [
+        "desert",
+        "horse",
+        "mountain",
+        "fire",
+        "forest",
+        "ocean"
+      ]
+    },
+    {
+      "name": "Horror",
+      "themes": [
+        "fog",
+        "night",
+        "forest",
+        "rain",
+        "fire",
+        "space"
+      ]
+    },
+    {
+      "name": "Mystery",
+      "themes": [
+        "fog",
+        "night",
+        "rain",
+        "people",
+        "forest",
+        "technology"
+      ]
+    },
+    {
+      "name": "Romance",
+      "themes": [
+        "couple",
+        "ocean",
+        "party",
+        "city",
+        "forest",
+        "people"
+      ]
+    },
+    {
+      "name": "Science Fiction",
+      "themes": [
+        "space",
+        "technology",
+        "city",
+        "night",
+        "desert",
+        "fire"
+      ]
+    },
+    {
+      "name": "Thriller",
+      "themes": [
+        "night",
+        "rain",
+        "car",
+        "technology",
+        "city",
+        "fog"
+      ]
+    },
+    {
+      "name": "Western",
+      "themes": [
+        "desert",
+        "horse",
+        "mountain",
+        "fire",
+        "car",
+        "forest"
+      ]
+    }
   ],
   "titles": [
     {
@@ -252,5 +393,33 @@
       "It earns every minute of its running time.",
       "For me it is one of the better releases of its year."
     ]
-  ]
+  ],
+  "trailer": {
+    "taglines": [
+      "This fall",
+      "This summer",
+      "This winter",
+      "Coming soon",
+      "Every secret has a price",
+      "Nothing stays buried",
+      "One chance to make it right",
+      "The truth is closer than you think",
+      "Not every road leads home",
+      "Some doors should stay closed",
+      "The story you were never told",
+      "When everything changes"
+    ],
+    "presents": [
+      "Starring",
+      "Featuring",
+      "With"
+    ],
+    "finales": [
+      "Only in theaters",
+      "In theaters soon",
+      "See it on the big screen",
+      "Coming to a cinema near you",
+      "World premiere soon"
+    ]
+  }
 }

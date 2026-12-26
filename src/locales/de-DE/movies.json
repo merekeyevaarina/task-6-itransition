@@ -1,19 +1,160 @@
 {
+  "fakerLocale": "de",
   "genres": [
-    "Action",
-    "Abenteuer",
-    "Animation",
-    "Komödie",
-    "Krimi",
-    "Drama",
-    "Fantasy",
-    "Historienfilm",
-    "Horror",
-    "Mystery",
-    "Liebesfilm",
-    "Science-Fiction",
-    "Thriller",
-    "Western"
+    {
+      "name": "Action",
+      "themes": [
+        "car",
+        "fire",
+        "city",
+        "mountain",
+        "technology",
+        "night"
+      ]
+    },
+    {
+      "name": "Abenteuer",
+      "themes": [
+        "mountain",
+        "desert",
+        "ocean",
+        "forest",
+        "horse",
+        "rain"
+      ]
+    },
+    {
+      "name": "Animation",
+      "themes": [
+        "space",
+        "technology",
+        "ocean",
+        "forest",
+        "desert",
+        "party"
+      ]
+    },
+    {
+      "name": "Komödie",
+      "themes": [
+        "party",
+        "people",
+        "couple",
+        "city",
+        "ocean",
+        "horse"
+      ]
+    },
+    {
+      "name": "Krimi",
+      "themes": [
+        "night",
+        "city",
+        "car",
+        "rain",
+        "people",
+        "fog"
+      ]
+    },
+    {
+      "name": "Drama",
+      "themes": [
+        "people",
+        "rain",
+        "couple",
+        "city",
+        "ocean",
+        "night"
+      ]
+    },
+    {
+      "name": "Fantasy",
+      "themes": [
+        "forest",
+        "fog",
+        "space",
+        "mountain",
+        "fire",
+        "horse"
+      ]
+    },
+    {
+      "name": "Historienfilm",
+      "themes": [
+        "desert",
+        "horse",
+        "mountain",
+        "fire",
+        "forest",
+        "ocean"
+      ]
+    },
+    {
+      "name": "Horror",
+      "themes": [
+        "fog",
+        "night",
+        "forest",
+        "rain",
+        "fire",
+        "space"
+      ]
+    },
+    {
+      "name": "Mystery",
+      "themes": [
+        "fog",
+        "night",
+        "rain",
+        "people",
+        "forest",
+        "technology"
+      ]
+    },
+    {
+      "name": "Liebesfilm",
+      "themes": [
+        "couple",
+        "ocean",
+        "party",
+        "city",
+        "forest",
+        "people"
+      ]
+    },
+    {
+      "name": "Science-Fiction",
+      "themes": [
+        "space",
+        "technology",
+        "city",
+        "night",
+        "desert",
+        "fire"
+      ]
+    },
+    {
+      "name": "Thriller",
+      "themes": [
+        "night",
+        "rain",
+        "car",
+        "technology",
+        "city",
+        "fog"
+      ]
+    },
+    {
+      "name": "Western",
+      "themes": [
+        "desert",
+        "horse",
+        "mountain",
+        "fire",
+        "car",
+        "forest"
+      ]
+    }
   ],
   "titles": [
     {
@@ -258,5 +399,33 @@
       "Keine Minute der Laufzeit ist verschenkt.",
       "Für mich gehört er zu den besseren Filmen des Jahres."
     ]
-  ]
+  ],
+  "trailer": {
+    "taglines": [
+      "Diesen Herbst",
+      "Diesen Sommer",
+      "Diesen Winter",
+      "Demnächst",
+      "Jedes Geheimnis hat seinen Preis",
+      "Nichts bleibt begraben",
+      "Eine einzige Chance",
+      "Die Wahrheit ist näher, als du denkst",
+      "Nicht jeder Weg führt nach Hause",
+      "Manche Türen sollten zu bleiben",
+      "Die Geschichte, die niemand erzählt hat",
+      "Wenn sich alles ändert"
+    ],
+    "presents": [
+      "Mit",
+      "In der Hauptrolle",
+      "Mit dabei"
+    ],
+    "finales": [
+      "Nur im Kino",
+      "Bald im Kino",
+      "Auf der großen Leinwand",
+      "Demnächst in deinem Kino",
+      "Bald Weltpremiere"
+    ]
+  }
 }

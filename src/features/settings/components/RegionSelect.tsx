@@ -3,14 +3,14 @@
 import { useId } from "react";
 import { Form } from "react-bootstrap";
 import { Globe } from "lucide-react";
-import { localeCodes, locales } from "@/locales";
-import type { Locale } from "@/types/locales";
+import { useLocales } from "../context/LocalesProvider";
 import type { RegionSelectProps } from "@/types/components";
 import { Field } from "./Field";
 import styles from "./Toolbar.module.css";
 
 export function RegionSelect({ label, value, onChange }: RegionSelectProps) {
   const id = useId();
+  const locales = useLocales();
 
   return (
     <Field label={label} icon={<Globe size={14} />} htmlFor={id}>
@@ -18,11 +18,11 @@ export function RegionSelect({ label, value, onChange }: RegionSelectProps) {
         id={id}
         className={styles.region}
         value={value}
-        onChange={(event) => onChange(event.target.value as Locale)}
+        onChange={(event) => onChange(event.target.value)}
       >
-        {localeCodes.map((code) => (
+        {Object.entries(locales).map(([code, { regionName }]) => (
           <option key={code} value={code}>
-            {locales[code].regionName}
+            {regionName}
           </option>
         ))}
       </Form.Select>

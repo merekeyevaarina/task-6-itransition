@@ -3,11 +3,13 @@
 import { useEffect } from "react";
 import { Clapperboard } from "lucide-react";
 import { Toolbar } from "@/features/settings/components/Toolbar";
+import { LocalesProvider } from "@/features/settings/context/LocalesProvider";
 import { useSettings } from "@/features/settings/hooks/useSettings";
+import type { MovieStoreProps } from "@/types/components";
 import { MovieCatalog } from "./MovieCatalog";
 import styles from "./MovieStore.module.css";
 
-export function MovieStore() {
+export function MovieStore({ locales }: MovieStoreProps) {
   const { settings, updateSetting } = useSettings();
 
   useEffect(() => {
@@ -15,7 +17,7 @@ export function MovieStore() {
   }, [settings.locale]);
 
   return (
-    <>
+    <LocalesProvider locales={locales}>
       <header className={styles.header}>
         <div className={styles.brand}>
           <Clapperboard size={28} />
@@ -24,6 +26,6 @@ export function MovieStore() {
         <Toolbar settings={settings} onChange={updateSetting} />
       </header>
       <MovieCatalog settings={settings} />
-    </>
+    </LocalesProvider>
   );
 }

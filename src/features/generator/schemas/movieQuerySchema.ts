@@ -1,8 +1,9 @@
 import { z } from "zod";
 import { AVERAGE_LIMITS, DEFAULT_SETTINGS, MAX_SEED_LENGTH } from "@/config/settings";
-import { localeCodes } from "@/locales";
+import { getLocaleCodes } from "@/lib/locales/loadLocales";
 
 const { min, max } = AVERAGE_LIMITS;
+const localeCodes = getLocaleCodes();
 const seedMessage = `seed must be 1 to ${MAX_SEED_LENGTH} digits`;
 const pageMessage = "page must be a positive integer";
 
