@@ -7,7 +7,7 @@ export function TrailerPoster({ movie, text }: TrailerPosterProps) {
   return (
     <div
       className={styles.poster}
-      style={{ background: posterBackground(movie.trailerSeed) }}
+      style={{ background: posterBackground(movie.poster) }}
     >
       <button
         type="button"

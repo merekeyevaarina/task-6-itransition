@@ -5,6 +5,12 @@ export type Review = {
   text: string;
 };
 
+export type Poster = {
+  angle: number;
+  fromHue: number;
+  toHue: number;
+};
+
 export type MovieCore = {
   title: string;
   actors: string[];
@@ -16,7 +22,7 @@ export type Movie = MovieCore & {
   index: number;
   likes: number;
   reviews: Review[];
-  trailerSeed: string;
+  poster: Poster;
 };
 
 export type MovieQuery = {
