@@ -16,12 +16,15 @@
   "details": "Details",
   "hideDetails": "Hide details",
   "play": "Play trailer",
-  "trailerSoon": "Trailers are coming soon",
   "noReviews": "No reviews yet",
   "previous": "Previous",
   "next": "Next",
   "page": "Page",
   "loading": "Loading",
   "loadError": "Could not load movies",
-  "retry": "Try again"
+  "retry": "Try again",
+  "stop": "Stop trailer",
+  "mute": "Mute",
+  "unmute": "Unmute",
+  "trailerError": "Could not play the trailer"
 }

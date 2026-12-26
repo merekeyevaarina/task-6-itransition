@@ -8,7 +8,7 @@ import { generateGenre, generateYear } from "../generators/details";
 import { generateLikes } from "../generators/likes";
 import { generateReviews } from "../generators/reviews";
 import { generateTitle } from "../generators/title";
-import { generatePoster } from "../generators/poster";
+import { generateTrailer } from "@/features/trailer/generators/trailer";
 
 export function generateMovie(query: MovieQuery, position: number): Movie {
   const { locale, seed, page, likes, reviews } = query;
@@ -17,16 +17,17 @@ export function generateMovie(query: MovieQuery, position: number): Movie {
     createStream: (name) => createRandom(seed, locale, page, position, name),
   };
   const actors = generateActors(context);
+  const title = generateTitle(context);
   const genre = generateGenre(context);
 
   return {
     index: (page - 1) * BATCH_SIZE + position + 1,
-    title: generateTitle(context),
+    title,
     actors,
     year: generateYear(context),
     genre: genre.name,
     likes: generateLikes(context, likes),
     reviews: generateReviews(context, reviews, actors[0]),
-    poster: generatePoster(context),
+    trailer: generateTrailer(context, { title, genre, leadActor: actors[0] }),
   };
 }

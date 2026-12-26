@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Button } from "react-bootstrap";
 import type { MovieItemProps } from "@/types/components";
 import { MovieFeedback } from "./MovieFeedback";
-import { TrailerPoster } from "./TrailerPoster";
+import { TrailerPlayer } from "@/features/trailer/components/TrailerPlayer";
 import styles from "./Movies.module.css";
 
 export function MovieCard({ movie, text }: MovieItemProps) {
@@ -12,7 +12,7 @@ export function MovieCard({ movie, text }: MovieItemProps) {
 
   return (
     <article className={styles.card}>
-      <TrailerPoster movie={movie} text={text} />
+      <TrailerPlayer trailer={movie.trailer} title={movie.title} text={text} />
       <div className={styles.cardBody}>
         <span className={styles.muted}>
           #{movie.index} · {movie.year} · {movie.genre}

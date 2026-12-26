@@ -1,14 +1,9 @@
 import type { Locale } from "@/types/locales";
+import type { Trailer } from "@/types/trailer";
 
 export type Review = {
   author: string;
   text: string;
-};
-
-export type Poster = {
-  angle: number;
-  fromHue: number;
-  toHue: number;
 };
 
 export type MovieCore = {
@@ -22,7 +17,7 @@ export type Movie = MovieCore & {
   index: number;
   likes: number;
   reviews: Review[];
-  poster: Poster;
+  trailer: Trailer;
 };
 
 export type MovieQuery = {

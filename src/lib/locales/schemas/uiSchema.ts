@@ -20,7 +20,6 @@ export const uiSchema = z.object({
   details: label,
   hideDetails: label,
   play: label,
-  trailerSoon: label,
   noReviews: label,
   previous: label,
   next: label,
@@ -28,4 +27,8 @@ export const uiSchema = z.object({
   loading: label,
   loadError: label,
   retry: label,
+  stop: label,
+  mute: label,
+  unmute: label,
+  trailerError: label,
 });

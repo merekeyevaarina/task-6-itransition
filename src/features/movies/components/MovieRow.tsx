@@ -4,7 +4,7 @@ import { useState } from "react";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import type { MovieItemProps } from "@/types/components";
 import { MovieFeedback } from "./MovieFeedback";
-import { TrailerPoster } from "./TrailerPoster";
+import { TrailerPlayer } from "@/features/trailer/components/TrailerPlayer";
 import styles from "./Movies.module.css";
 
 export function MovieRow({ movie, text }: MovieItemProps) {
@@ -34,7 +34,7 @@ export function MovieRow({ movie, text }: MovieItemProps) {
         <tr>
           <td colSpan={5}>
             <div className={styles.details}>
-              <TrailerPoster movie={movie} text={text} />
+              <TrailerPlayer trailer={movie.trailer} title={movie.title} text={text} />
               <MovieFeedback movie={movie} text={text} />
             </div>
           </td>

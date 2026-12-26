@@ -16,12 +16,15 @@
   "details": "Details",
   "hideDetails": "Details ausblenden",
   "play": "Trailer abspielen",
-  "trailerSoon": "Trailer folgen bald",
   "noReviews": "Noch keine Rezensionen",
   "previous": "Zurück",
   "next": "Weiter",
   "page": "Seite",
   "loading": "Wird geladen",
   "loadError": "Filme konnten nicht geladen werden",
-  "retry": "Erneut versuchen"
+  "retry": "Erneut versuchen",
+  "stop": "Trailer stoppen",
+  "mute": "Ton aus",
+  "unmute": "Ton an",
+  "trailerError": "Trailer konnte nicht abgespielt werden"
 }

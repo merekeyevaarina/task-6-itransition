@@ -1,6 +1,7 @@
 import type { Locale, UiLocales, UiStrings } from "@/types/locales";
 import type { Movie, MovieFilters } from "@/types/movies";
 import type { Settings, ViewMode } from "@/types/settings";
+import type { Trailer } from "@/types/trailer";
 
 export type MovieStoreProps = {
   locales: UiLocales;
@@ -63,7 +64,15 @@ export type MovieItemProps = {
   text: UiStrings;
 };
 
-export type TrailerPosterProps = MovieItemProps;
+export type TrailerPlayerProps = {
+  trailer: Trailer;
+  title: string;
+  text: UiStrings;
+};
+
+export type TrailerStageProps = TrailerPlayerProps & {
+  onClose: () => void;
+};
 
 export type MovieTableProps = {
   movies: Movie[];
