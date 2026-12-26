@@ -10,6 +10,10 @@ export function randomInteger(random: Random, min: number, max: number): number 
   return min + Math.floor(random() * (max - min + 1));
 }
 
+export function randomBetween(random: Random, min: number, max: number): number {
+  return Math.round((min + random() * (max - min)) * 100) / 100;
+}
+
 export function pick<T>(random: Random, items: readonly T[]): T {
   return items[Math.floor(random() * items.length)];
 }
