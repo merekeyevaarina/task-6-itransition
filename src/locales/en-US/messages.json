@@ -1,0 +1,23 @@
+{
+  "name": "English (USA)",
+  "ui": {
+    "language": "Language",
+    "seed": "Seed",
+    "randomSeed": "Random seed",
+    "likes": "Likes",
+    "reviews": "Reviews",
+    "view": "View",
+    "table": "Table",
+    "gallery": "Gallery",
+    "index": "#",
+    "title": "Title",
+    "actors": "Actors",
+    "year": "Year",
+    "genre": "Genre",
+    "details": "Likes and reviews",
+    "noReviews": "No reviews yet",
+    "empty": "No movies to show",
+    "previousPage": "Previous page",
+    "nextPage": "Next page"
+  }
+}

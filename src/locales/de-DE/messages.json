@@ -1,0 +1,23 @@
+{
+  "name": "Deutsch (Deutschland)",
+  "ui": {
+    "language": "Sprache",
+    "seed": "Seed",
+    "randomSeed": "Zufälliger Seed",
+    "likes": "Likes",
+    "reviews": "Rezensionen",
+    "view": "Ansicht",
+    "table": "Tabelle",
+    "gallery": "Galerie",
+    "index": "Nr.",
+    "title": "Titel",
+    "actors": "Besetzung",
+    "year": "Jahr",
+    "genre": "Genre",
+    "details": "Likes und Rezensionen",
+    "noReviews": "Noch keine Rezensionen",
+    "empty": "Keine Filme vorhanden",
+    "previousPage": "Vorherige Seite",
+    "nextPage": "Nächste Seite"
+  }
+}
