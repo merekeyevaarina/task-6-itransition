@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@faker-js/faker": "^10.6.0",
@@ -20,12 +22,14 @@
     "seedrandom": "^3.0.5"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/seedrandom": "^3.0.8",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^4.1.12"
   }
 }
