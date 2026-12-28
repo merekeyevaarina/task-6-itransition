@@ -1,47 +1,41 @@
+import { z } from "zod";
 import { getLocales } from "@/lib/locales";
 import type { GenerationRequest } from "@/types/generation";
 
-const SEED_PATTERN = /^\d{0,20}$/;
-const PAGE_PATTERN = /^[1-9]\d{0,8}$/;
-const AVERAGE_PATTERN = /^\d+(\.\d+)?$/;
 const AVERAGE_MAX = 10;
 
-function isAverage(value: string): boolean {
-  return AVERAGE_PATTERN.test(value) && Number(value) <= AVERAGE_MAX;
-}
+const average = z
+  .string()
+  .regex(/^\d+(\.\d+)?$/)
+  .transform(Number)
+  .pipe(z.number().max(AVERAGE_MAX));
+
+const schema = z.object({
+  locale: z
+    .string()
+    .refine((code) => getLocales().some((option) => option.code === code)),
+  seed: z.string().regex(/^\d{0,20}$/),
+  page: z
+    .string()
+    .regex(/^[1-9]\d{0,8}$/)
+    .transform(Number),
+  likes: average,
+  reviews: average,
+});
 
 export function parseGenerationRequest(
   params: URLSearchParams,
 ): { request: GenerationRequest } | { error: string } {
-  const locale = params.get("locale") ?? "";
-  const seed = params.get("seed") ?? "";
-  const page = params.get("page") ?? "";
-  const likes = params.get("likes") ?? "";
-  const reviews = params.get("reviews") ?? "";
+  const result = schema.safeParse(
+    Object.fromEntries(
+      Object.keys(schema.shape).map((name) => [name, params.get(name) ?? ""]),
+    ),
+  );
 
-  if (!getLocales().some((option) => option.code === locale)) {
-    return { error: "Invalid parameter: locale" };
-  }
-  if (!SEED_PATTERN.test(seed)) {
-    return { error: "Invalid parameter: seed" };
-  }
-  if (!PAGE_PATTERN.test(page)) {
-    return { error: "Invalid parameter: page" };
-  }
-  if (!isAverage(likes)) {
-    return { error: "Invalid parameter: likes" };
-  }
-  if (!isAverage(reviews)) {
-    return { error: "Invalid parameter: reviews" };
+  if (!result.success) {
+    const name = String(result.error.issues[0].path[0]);
+    return { error: `Invalid parameter: ${name}` };
   }
 
-  return {
-    request: {
-      locale,
-      seed,
-      page: Number(page),
-      likes: Number(likes),
-      reviews: Number(reviews),
-    },
-  };
+  return { request: result.data };
 }
