@@ -1,0 +1,204 @@
+{
+  "fakerLocale": "en_US",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Documentary",
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Romance",
+    "Science Fiction",
+    "Thriller"
+  ],
+  "titleGroups": [
+    {
+      "templates": [
+        "The {adjective} {noun}",
+        "{adjective} {noun}",
+        "The {noun} {place}",
+        "A {noun} {place}",
+        "The Last {noun} {place}"
+      ],
+      "words": {
+        "adjective": [
+          "Silent",
+          "Hidden",
+          "Broken",
+          "Distant",
+          "Golden",
+          "Crimson",
+          "Forgotten",
+          "Restless",
+          "Frozen",
+          "Secret",
+          "Wild",
+          "Burning",
+          "Lonely",
+          "Second",
+          "Midnight",
+          "Final",
+          "Quiet",
+          "Hollow",
+          "Savage",
+          "Bright"
+        ],
+        "noun": [
+          "Summer",
+          "Witness",
+          "Harbor",
+          "Promise",
+          "Shadow",
+          "River",
+          "Station",
+          "Letter",
+          "Garden",
+          "Voyage",
+          "Signal",
+          "Kingdom",
+          "Stranger",
+          "Winter",
+          "Lighthouse",
+          "Season",
+          "Frontier",
+          "Melody",
+          "Verdict",
+          "Horizon"
+        ],
+        "place": [
+          "of the North",
+          "by the Sea",
+          "in the Fog",
+          "Without a Name",
+          "Beyond the River",
+          "Before the Storm",
+          "of Glass",
+          "at Dawn",
+          "from Nowhere",
+          "Under the Snow",
+          "of Ashes",
+          "After Dark"
+        ]
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "openings": [
+        "A film that stays with you long after the credits.",
+        "I did not expect to enjoy it this much.",
+        "This is the kind of movie that rarely gets made anymore.",
+        "From the very first scene I was hooked.",
+        "What a wonderful surprise.",
+        "Easily one of the best evenings I have spent at the movies.",
+        "It grabbed my attention and never let go.",
+        "Confident, warm and beautifully made.",
+        "I walked out with a big smile.",
+        "This one exceeded every expectation."
+      ],
+      "details": [
+        "The camera captures every mood with real precision.",
+        "The cast brings the characters fully to life.",
+        "The score fits each moment perfectly.",
+        "The script is sharp and full of memorable lines.",
+        "The pacing never drags for a second.",
+        "The locations look stunning on a big screen.",
+        "Even the smallest roles feel carefully written.",
+        "The ending is both surprising and earned.",
+        "The dialogue sounds natural from start to finish.",
+        "The quiet scenes are as strong as the loud ones."
+      ],
+      "verdicts": [
+        "Go and see it.",
+        "I would happily watch it again.",
+        "Highly recommended.",
+        "A clear favorite of mine this year.",
+        "Do not miss it.",
+        "It is worth every minute.",
+        "I will be telling my friends about it.",
+        "Five stars from me.",
+        "Bring someone you care about.",
+        "It deserves a wide audience."
+      ]
+    },
+    {
+      "openings": [
+        "I left the theater with mixed feelings.",
+        "There is a good movie hiding in here somewhere.",
+        "The idea is better than the result.",
+        "It starts strong and then loses some steam.",
+        "Not bad, but not what I had hoped for.",
+        "A solid effort with obvious weak spots.",
+        "Some parts work very well and others do not.",
+        "It is a decent way to pass an evening.",
+        "I wanted to like it more than I did.",
+        "The result is pleasant but uneven."
+      ],
+      "details": [
+        "The visuals are lovely, yet the story feels thin.",
+        "The lead performance is great, but the rest of the cast has little to do.",
+        "The first half flows nicely while the second half drags.",
+        "The music is memorable, though it is often too loud.",
+        "There are clever moments buried between predictable ones.",
+        "The premise is fresh, but the ending plays it safe.",
+        "The dialogue shines in places and falls flat in others.",
+        "The atmosphere is strong, although the characters stay distant.",
+        "A tighter edit would have helped a lot.",
+        "The action is well staged, but the stakes never feel real."
+      ],
+      "verdicts": [
+        "Worth a look if you are curious.",
+        "Fine for a rainy evening.",
+        "Keep your expectations modest.",
+        "I doubt I will watch it twice.",
+        "Fans of the genre may like it more.",
+        "Three stars seems fair.",
+        "Wait until you can watch it at home.",
+        "It is neither a triumph nor a disaster.",
+        "You could do better, and you could do worse.",
+        "I am still not sure what to make of it."
+      ]
+    },
+    {
+      "openings": [
+        "I really struggled to stay awake.",
+        "This was a disappointment from start to finish.",
+        "I kept checking the time.",
+        "Sadly, almost nothing here works.",
+        "I expected far more from this one.",
+        "What a tiring two hours.",
+        "The trailer promised much more than the film delivers.",
+        "I cannot remember the last time I was this bored.",
+        "It feels like a first draft.",
+        "Very little of it made sense to me."
+      ],
+      "details": [
+        "The plot is predictable and full of holes.",
+        "The characters behave in ways no real person would.",
+        "The dialogue is stiff and repetitive.",
+        "The pacing is painfully slow.",
+        "The editing makes simple scenes hard to follow.",
+        "The jokes land with a thud.",
+        "The music tries to create emotions the story never earns.",
+        "The actors seem as lost as the audience.",
+        "The ending arrives out of nowhere.",
+        "The effects look cheap and distracting."
+      ],
+      "verdicts": [
+        "Skip it.",
+        "Save your money.",
+        "I would not recommend it to anyone.",
+        "One star at most.",
+        "Find something else to watch.",
+        "I want my evening back.",
+        "Not even worth it on a slow night.",
+        "Once was already too much.",
+        "It is best forgotten.",
+        "I left before the credits."
+      ]
+    }
+  ]
+}
