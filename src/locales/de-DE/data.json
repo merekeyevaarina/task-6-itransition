@@ -1,0 +1,399 @@
+{
+  "fakerLocale": "de",
+  "genres": [
+    "Action",
+    "Abenteuer",
+    "Animation",
+    "Komödie",
+    "Krimi",
+    "Dokumentarfilm",
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Liebesfilm",
+    "Science-Fiction",
+    "Thriller"
+  ],
+  "titleGroups": [
+    {
+      "templates": [
+        "Der {adjective} {noun}",
+        "Ein {adjective}r {noun}",
+        "Der {noun} {place}"
+      ],
+      "words": {
+        "adjective": [
+          "stille",
+          "verborgene",
+          "letzte",
+          "ferne",
+          "goldene",
+          "vergessene",
+          "rastlose",
+          "gefrorene",
+          "geheime",
+          "wilde",
+          "brennende",
+          "einsame",
+          "zweite",
+          "endlose",
+          "leise",
+          "helle",
+          "fremde",
+          "verlorene",
+          "kalte",
+          "lange"
+        ],
+        "noun": [
+          "Sommer",
+          "Zeuge",
+          "Hafen",
+          "Schatten",
+          "Fluss",
+          "Bahnhof",
+          "Brief",
+          "Garten",
+          "Winter",
+          "Leuchtturm",
+          "Wächter",
+          "Horizont",
+          "Traum",
+          "Weg",
+          "Sturm",
+          "Spiegel",
+          "Gast",
+          "Schwur",
+          "Morgen",
+          "Jäger"
+        ],
+        "place": [
+          "am Meer",
+          "im Nebel",
+          "ohne Namen",
+          "hinter dem Fluss",
+          "vor dem Sturm",
+          "aus dem Norden",
+          "im Schnee",
+          "aus Glas",
+          "am Ende der Welt",
+          "nach Mitternacht",
+          "im Tal",
+          "aus dem Nichts"
+        ]
+      }
+    },
+    {
+      "templates": [
+        "Das {adjective} {noun}",
+        "Ein {adjective}s {noun}",
+        "Das {noun} {place}"
+      ],
+      "words": {
+        "adjective": [
+          "stille",
+          "verborgene",
+          "letzte",
+          "ferne",
+          "goldene",
+          "vergessene",
+          "rastlose",
+          "gefrorene",
+          "geheime",
+          "wilde",
+          "brennende",
+          "einsame",
+          "zweite",
+          "endlose",
+          "leise",
+          "helle",
+          "fremde",
+          "verlorene",
+          "kalte",
+          "lange"
+        ],
+        "noun": [
+          "Versprechen",
+          "Haus",
+          "Signal",
+          "Königreich",
+          "Urteil",
+          "Lied",
+          "Geheimnis",
+          "Schiff",
+          "Fenster",
+          "Licht",
+          "Dorf",
+          "Spiel",
+          "Zeichen",
+          "Jahr",
+          "Herz",
+          "Feuer",
+          "Echo",
+          "Rätsel",
+          "Ufer",
+          "Tor"
+        ],
+        "place": [
+          "am Meer",
+          "im Nebel",
+          "ohne Namen",
+          "hinter dem Fluss",
+          "vor dem Sturm",
+          "aus dem Norden",
+          "im Schnee",
+          "aus Glas",
+          "am Ende der Welt",
+          "nach Mitternacht",
+          "im Tal",
+          "aus dem Nichts"
+        ]
+      }
+    },
+    {
+      "templates": [
+        "Die {adjective} {noun}",
+        "Eine {adjective} {noun}",
+        "Die {noun} {place}"
+      ],
+      "words": {
+        "adjective": [
+          "stille",
+          "verborgene",
+          "letzte",
+          "ferne",
+          "goldene",
+          "vergessene",
+          "rastlose",
+          "gefrorene",
+          "geheime",
+          "wilde",
+          "brennende",
+          "einsame",
+          "zweite",
+          "endlose",
+          "leise",
+          "helle",
+          "fremde",
+          "verlorene",
+          "kalte",
+          "lange"
+        ],
+        "noun": [
+          "Reise",
+          "Spur",
+          "Insel",
+          "Brücke",
+          "Nacht",
+          "Stadt",
+          "Melodie",
+          "Grenze",
+          "Zeugin",
+          "Quelle",
+          "Jahreszeit",
+          "Lüge",
+          "Rückkehr",
+          "Hoffnung",
+          "Straße",
+          "Flut",
+          "Botschaft",
+          "Wahrheit",
+          "Stimme",
+          "Flucht"
+        ],
+        "place": [
+          "am Meer",
+          "im Nebel",
+          "ohne Namen",
+          "hinter dem Fluss",
+          "vor dem Sturm",
+          "aus dem Norden",
+          "im Schnee",
+          "aus Glas",
+          "am Ende der Welt",
+          "nach Mitternacht",
+          "im Tal",
+          "aus dem Nichts"
+        ]
+      }
+    },
+    {
+      "templates": ["Die {adjective}n {noun}", "Die {noun} {place}"],
+      "words": {
+        "adjective": [
+          "stille",
+          "verborgene",
+          "letzte",
+          "ferne",
+          "goldene",
+          "vergessene",
+          "rastlose",
+          "gefrorene",
+          "geheime",
+          "wilde",
+          "brennende",
+          "einsame",
+          "zweite",
+          "endlose",
+          "leise",
+          "helle",
+          "fremde",
+          "verlorene",
+          "kalte",
+          "lange"
+        ],
+        "noun": [
+          "Jahre",
+          "Kinder",
+          "Stunden",
+          "Briefe",
+          "Träume",
+          "Schatten",
+          "Inseln",
+          "Wächter",
+          "Stimmen",
+          "Spuren",
+          "Sterne",
+          "Nächte",
+          "Gärten",
+          "Schwestern",
+          "Brüder",
+          "Gäste",
+          "Lieder",
+          "Wege",
+          "Zeichen",
+          "Tage"
+        ],
+        "place": [
+          "am Meer",
+          "im Nebel",
+          "ohne Namen",
+          "hinter dem Fluss",
+          "vor dem Sturm",
+          "aus dem Norden",
+          "im Schnee",
+          "aus Glas",
+          "am Ende der Welt",
+          "nach Mitternacht",
+          "im Tal",
+          "aus dem Nichts"
+        ]
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "openings": [
+        "Ein Film, der lange nachwirkt.",
+        "So gut hatte ich ihn mir nicht vorgestellt.",
+        "Solche Filme werden heute nur noch selten gedreht.",
+        "Schon die erste Szene hat mich gepackt.",
+        "Was für eine schöne Überraschung.",
+        "Einer der besten Kinoabende seit Langem.",
+        "Die Geschichte hat mich nicht mehr losgelassen.",
+        "Selbstbewusst, warmherzig und wunderbar gemacht.",
+        "Ich bin mit einem breiten Lächeln aus dem Saal gegangen.",
+        "Dieser Film hat alle meine Erwartungen übertroffen."
+      ],
+      "details": [
+        "Die Kamera fängt jede Stimmung genau ein.",
+        "Das Ensemble erweckt die Figuren zum Leben.",
+        "Die Musik passt perfekt zu jedem Moment.",
+        "Das Drehbuch ist klug und voller starker Sätze.",
+        "Das Tempo lässt keine Sekunde nach.",
+        "Die Schauplätze sehen auf der großen Leinwand großartig aus.",
+        "Selbst die kleinsten Rollen sind sorgfältig geschrieben.",
+        "Das Ende ist überraschend und zugleich stimmig.",
+        "Die Dialoge klingen von Anfang bis Ende natürlich.",
+        "Die leisen Szenen sind so stark wie die lauten."
+      ],
+      "verdicts": [
+        "Unbedingt ansehen.",
+        "Den würde ich gern noch einmal sehen.",
+        "Sehr zu empfehlen.",
+        "Für mich ein Höhepunkt des Jahres.",
+        "Das sollte man nicht verpassen.",
+        "Jede Minute lohnt sich.",
+        "Davon werde ich meinen Freunden erzählen.",
+        "Von mir gibt es fünf Sterne.",
+        "Am besten mit einem lieben Menschen anschauen.",
+        "Er verdient ein großes Publikum."
+      ]
+    },
+    {
+      "openings": [
+        "Ich bin mit gemischten Gefühlen aus dem Kino gegangen.",
+        "Irgendwo darin steckt ein guter Film.",
+        "Die Idee ist besser als das Ergebnis.",
+        "Der Anfang ist stark, danach geht die Luft aus.",
+        "Nicht schlecht, aber auch nicht das, was ich erhofft hatte.",
+        "Solide Arbeit mit deutlichen Schwächen.",
+        "Manches gelingt sehr gut, anderes gar nicht.",
+        "Als Abendunterhaltung geht das in Ordnung.",
+        "Ich hätte den Film gern mehr gemocht.",
+        "Das Ganze ist angenehm, aber unausgewogen."
+      ],
+      "details": [
+        "Die Bilder sind schön, doch die Handlung bleibt dünn.",
+        "Die Hauptrolle überzeugt, der Rest hat wenig zu tun.",
+        "Die erste Hälfte läuft rund, die zweite zieht sich.",
+        "Die Musik bleibt im Ohr, ist aber oft zu laut.",
+        "Zwischen vorhersehbaren Momenten verstecken sich gute Einfälle.",
+        "Die Ausgangsidee ist frisch, das Ende dagegen sehr brav.",
+        "Die Dialoge glänzen stellenweise und wirken dann wieder hölzern.",
+        "Die Atmosphäre stimmt, aber die Figuren bleiben fern.",
+        "Ein strafferer Schnitt hätte viel geholfen.",
+        "Die Action ist gut inszeniert, doch es fehlt die Spannung."
+      ],
+      "verdicts": [
+        "Wer neugierig ist, kann reinschauen.",
+        "Für einen Regenabend reicht es.",
+        "Man sollte nicht zu viel erwarten.",
+        "Ein zweites Mal brauche ich ihn nicht.",
+        "Fans des Genres gefällt er vielleicht besser.",
+        "Drei Sterne sind fair.",
+        "Es genügt, ihn später zu Hause zu sehen.",
+        "Weder ein Triumph noch eine Katastrophe.",
+        "Es gibt Besseres, aber auch Schlechteres.",
+        "Ich weiß noch nicht, was ich davon halten soll."
+      ]
+    },
+    {
+      "openings": [
+        "Ich hatte große Mühe, wach zu bleiben.",
+        "Eine Enttäuschung von Anfang bis Ende.",
+        "Ich habe ständig auf die Uhr geschaut.",
+        "Leider funktioniert hier fast nichts.",
+        "Davon hatte ich deutlich mehr erwartet.",
+        "Was für zwei anstrengende Stunden.",
+        "Der Trailer hat viel mehr versprochen, als der Film hält.",
+        "So sehr habe ich mich lange nicht gelangweilt.",
+        "Das wirkt wie ein erster Entwurf.",
+        "Vieles davon ergab für mich keinen Sinn."
+      ],
+      "details": [
+        "Die Handlung ist vorhersehbar und voller Lücken.",
+        "Die Figuren verhalten sich wie kein echter Mensch.",
+        "Die Dialoge sind steif und wiederholen sich.",
+        "Das Tempo ist quälend langsam.",
+        "Durch den Schnitt sind selbst einfache Szenen schwer zu verfolgen.",
+        "Die Witze zünden einfach nicht.",
+        "Die Musik will Gefühle erzwingen, die nie entstehen.",
+        "Die Darsteller wirken so ratlos wie das Publikum.",
+        "Das Ende kommt aus dem Nichts.",
+        "Die Effekte sehen billig aus und lenken ab."
+      ],
+      "verdicts": [
+        "Lieber auslassen.",
+        "Das Geld kann man sich sparen.",
+        "Ich würde ihn niemandem empfehlen.",
+        "Höchstens ein Stern.",
+        "Sucht euch besser etwas anderes aus.",
+        "Ich hätte gern meinen Abend zurück.",
+        "Nicht einmal bei Langeweile lohnt er sich.",
+        "Einmal war schon zu viel.",
+        "Am besten schnell vergessen.",
+        "Ich bin vor dem Abspann gegangen."
+      ]
+    }
+  ]
+}
