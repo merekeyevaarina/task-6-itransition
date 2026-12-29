@@ -16,8 +16,8 @@ const generate = (changes: Partial<GenerationRequest> = {}) =>
 const without = (movies: GeneratedMovie[], field: "likes" | "reviews") =>
   movies.map((movie) => ({ ...movie, [field]: null }));
 
-const checks = (movies: GeneratedMovie[]) =>
-  movies.map((movie) => [movie.mainCheck, movie.trailerCheck]);
+const core = (movies: GeneratedMovie[]) =>
+  movies.map((movie) => [movie.title, movie.trailerSeed]);
 
 describe("generateMovies", () => {
   it("returns the same batch for the same request", () => {
@@ -25,9 +25,9 @@ describe("generateMovies", () => {
     expect(generate()).toHaveLength(20);
   });
 
-  it("changes control numbers with the seed and the page", () => {
-    expect(checks(generate({ seed: "43" }))).not.toEqual(checks(generate()));
-    expect(checks(generate({ page: 2 }))).not.toEqual(checks(generate()));
+  it("changes titles and trailers with the seed and the page", () => {
+    expect(core(generate({ seed: "43" }))).not.toEqual(core(generate()));
+    expect(core(generate({ page: 2 }))).not.toEqual(core(generate()));
   });
 
   it("changes only likes when likes change", () => {
@@ -47,7 +47,7 @@ describe("generateMovies", () => {
   it.each([0, 10])("gives exactly %i likes and reviews", (count) => {
     for (const movie of generate({ likes: count, reviews: count })) {
       expect(movie.likes).toBe(count);
-      expect(movie.reviews).toBe(count);
+      expect(movie.reviews).toHaveLength(count);
     }
   });
 

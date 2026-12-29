@@ -19,5 +19,8 @@
     "empty": "Keine Filme vorhanden",
     "previousPage": "Vorherige Seite",
     "nextPage": "Nächste Seite"
+  },
+  "errors": {
+    "invalid_parameter": "Ungültiger Parameter: {parameter}"
   }
 }

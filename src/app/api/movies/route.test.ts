@@ -14,7 +14,7 @@ describe("GET /api/movies", () => {
 
     expect(response.status).toBe(200);
     expect(movies).toHaveLength(20);
-    expect(movies[0]).toMatchObject({ index: 21, likes: 10, reviews: 0 });
+    expect(movies[0]).toMatchObject({ index: 21, likes: 10, reviews: [] });
   });
 
   it("answers 400 to invalid parameters", async () => {
@@ -24,7 +24,8 @@ describe("GET /api/movies", () => {
 
     expect(response.status).toBe(400);
     expect(await response.json()).toEqual({
-      error: "Invalid parameter: likes",
+      error: "invalid_parameter",
+      parameter: "likes",
     });
   });
 });

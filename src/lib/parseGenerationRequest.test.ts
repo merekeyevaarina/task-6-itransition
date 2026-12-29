@@ -43,7 +43,8 @@ describe("parseGenerationRequest", () => {
     ["reviews", "abc"],
   ])("rejects %s=%s", (name, value) => {
     expect(parse({ [name]: value })).toEqual({
-      error: `Invalid parameter: ${name}`,
+      error: "invalid_parameter",
+      parameter: name,
     });
   });
 });

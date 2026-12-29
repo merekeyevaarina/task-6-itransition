@@ -6,7 +6,7 @@ export async function GET(request: NextRequest) {
   const result = parseGenerationRequest(request.nextUrl.searchParams);
 
   if ("error" in result) {
-    return Response.json({ error: result.error }, { status: 400 });
+    return Response.json(result, { status: 400 });
   }
 
   return Response.json({ movies: generateMovies(result.request) });

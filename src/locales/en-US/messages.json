@@ -19,5 +19,8 @@
     "empty": "No movies to show",
     "previousPage": "Previous page",
     "nextPage": "Next page"
+  },
+  "errors": {
+    "invalid_parameter": "Invalid parameter: {parameter}"
   }
 }

@@ -1,6 +1,9 @@
 import { z } from "zod";
 import { getLocales } from "@/lib/locales";
-import type { GenerationRequest } from "@/types/generation";
+import type {
+  GenerationError,
+  GenerationRequest,
+} from "@/types/generation";
 
 const AVERAGE_MAX = 10;
 
@@ -25,7 +28,7 @@ const schema = z.object({
 
 export function parseGenerationRequest(
   params: URLSearchParams,
-): { request: GenerationRequest } | { error: string } {
+): { request: GenerationRequest } | GenerationError {
   const result = schema.safeParse(
     Object.fromEntries(
       Object.keys(schema.shape).map((name) => [name, params.get(name) ?? ""]),
@@ -33,8 +36,8 @@ export function parseGenerationRequest(
   );
 
   if (!result.success) {
-    const name = String(result.error.issues[0].path[0]);
-    return { error: `Invalid parameter: ${name}` };
+    const parameter = String(result.error.issues[0].path[0]);
+    return { error: "invalid_parameter", parameter };
   }
 
   return { request: result.data };
