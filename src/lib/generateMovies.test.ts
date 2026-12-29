@@ -16,8 +16,11 @@ const generate = (changes: Partial<GenerationRequest> = {}) =>
 const without = (movies: GeneratedMovie[], field: "likes" | "reviews") =>
   movies.map((movie) => ({ ...movie, [field]: null }));
 
-const core = (movies: GeneratedMovie[]) =>
-  movies.map((movie) => [movie.title, movie.trailerSeed]);
+const content = (movies: GeneratedMovie[]) => ({
+  titles: movies.map((movie) => movie.title),
+  actors: movies.map((movie) => movie.actors),
+  texts: movies.map((movie) => movie.reviews.map((review) => review.text)),
+});
 
 describe("generateMovies", () => {
   it("returns the same batch for the same request", () => {
@@ -25,9 +28,17 @@ describe("generateMovies", () => {
     expect(generate()).toHaveLength(20);
   });
 
-  it("changes titles and trailers with the seed and the page", () => {
-    expect(core(generate({ seed: "43" }))).not.toEqual(core(generate()));
-    expect(core(generate({ page: 2 }))).not.toEqual(core(generate()));
+  it.each<Partial<GenerationRequest>>([
+    { seed: "43" },
+    { page: 2 },
+    { locale: "de-DE" },
+  ])("changes titles, actors and reviews with %o", (changes) => {
+    const original = content(generate());
+    const changed = content(generate(changes));
+
+    expect(changed.titles).not.toEqual(original.titles);
+    expect(changed.actors).not.toEqual(original.actors);
+    expect(changed.texts).not.toEqual(original.texts);
   });
 
   it("changes only likes when likes change", () => {
@@ -44,11 +55,36 @@ describe("generateMovies", () => {
     );
   });
 
+  it("keeps the shared reviews when the average changes", () => {
+    const more = generate({ reviews: 6.5 });
+
+    generate().forEach((movie, position) => {
+      expect(more[position].reviews.slice(0, movie.reviews.length)).toEqual(
+        movie.reviews,
+      );
+    });
+  });
+
   it.each([0, 10])("gives exactly %i likes and reviews", (count) => {
     for (const movie of generate({ likes: count, reviews: count })) {
       expect(movie.likes).toBe(count);
       expect(movie.reviews).toHaveLength(count);
     }
+  });
+
+  it.each([0.5, 3.7])("averages %d likes and reviews", (average) => {
+    const movies = Array.from({ length: 100 }, (_, offset) =>
+      generate({ page: offset + 1, likes: average, reviews: average }),
+    ).flat();
+    const mean = (counts: number[]) =>
+      counts.reduce((sum, count) => sum + count, 0) / counts.length;
+
+    expect(
+      Math.abs(mean(movies.map((movie) => movie.likes)) - average),
+    ).toBeLessThan(0.05);
+    expect(
+      Math.abs(mean(movies.map((movie) => movie.reviews.length)) - average),
+    ).toBeLessThan(0.05);
   });
 
   it("starts the second page at 21", () => {
