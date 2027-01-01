@@ -18,7 +18,10 @@
     "noReviews": "No reviews yet",
     "empty": "No movies to show",
     "previousPage": "Previous page",
-    "nextPage": "Next page"
+    "nextPage": "Next page",
+    "loading": "Loading movies",
+    "loadError": "Could not load the movies",
+    "retry": "Try again"
   },
   "errors": {
     "invalid_parameter": "Invalid parameter: {parameter}"

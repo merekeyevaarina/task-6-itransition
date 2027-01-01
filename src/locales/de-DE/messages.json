@@ -18,7 +18,10 @@
     "noReviews": "Noch keine Rezensionen",
     "empty": "Keine Filme vorhanden",
     "previousPage": "Vorherige Seite",
-    "nextPage": "Nächste Seite"
+    "nextPage": "Nächste Seite",
+    "loading": "Filme werden geladen",
+    "loadError": "Die Filme konnten nicht geladen werden",
+    "retry": "Erneut versuchen"
   },
   "errors": {
     "invalid_parameter": "Ungültiger Parameter: {parameter}"
