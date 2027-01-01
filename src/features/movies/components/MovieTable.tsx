@@ -8,9 +8,10 @@ import { MovieReviews } from "./MovieReviews";
 
 type MovieTableProps = {
   movies: Movie[];
+  isLoading: boolean;
 };
 
-export function MovieTable({ movies }: MovieTableProps) {
+export function MovieTable({ movies, isLoading }: MovieTableProps) {
   const t = useTranslations("ui");
   const [expanded, setExpanded] = useState<number | null>(null);
 
@@ -30,7 +31,7 @@ export function MovieTable({ movies }: MovieTableProps) {
         </tr>
       </thead>
       <tbody>
-        {movies.length === 0 && (
+        {movies.length === 0 && !isLoading && (
           <tr>
             <td colSpan={5} className="text-center text-body-secondary py-4">
               {t("empty")}

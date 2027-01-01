@@ -6,9 +6,11 @@ import { Container } from "react-bootstrap";
 import { Toolbar } from "@/features/settings/components/Toolbar";
 import { useSettings } from "@/features/settings/hooks/useSettings";
 import type { LocaleOption } from "@/types/locale";
-import type { Movie } from "@/types/movie";
 import type { ViewMode } from "@/types/view";
+import { useMovieFeed } from "../hooks/useMovieFeed";
+import { useMovies } from "../hooks/useMovies";
 import { MovieGallery } from "./MovieGallery";
+import { MovieStatus } from "./MovieStatus";
 import { MovieTable } from "./MovieTable";
 import { TablePagination } from "./TablePagination";
 
@@ -25,7 +27,8 @@ export function MovieShowcase({ locales, defaultLocale }: MovieShowcaseProps) {
   const { messages } =
     locales.find((locale) => locale.code === settings.locale) ?? locales[0];
 
-  const movies: Movie[] = [];
+  const table = useMovies(settings, page, view === "table");
+  const gallery = useMovieFeed(settings, view === "gallery");
 
   const resultKey = [...Object.values(settings), page].join("|");
 
@@ -46,14 +49,33 @@ export function MovieShowcase({ locales, defaultLocale }: MovieShowcaseProps) {
         <Container fluid as="main" className="py-3">
           {view === "table" ? (
             <>
-              <MovieTable key={resultKey} movies={movies} />
-              <TablePagination
-                page={page}
-                onPageChange={setPage}
+              <MovieStatus
+                error={table.error}
+                isLoading={table.isLoading}
+                onRetry={table.retry}
               />
+              <MovieTable
+                key={resultKey}
+                movies={table.movies}
+                isLoading={table.isLoading || Boolean(table.error)}
+              />
+              <TablePagination page={page} onPageChange={setPage} />
             </>
           ) : (
-            <MovieGallery key={resultKey} movies={movies} />
+            <>
+              <MovieGallery
+                key={resultKey}
+                movies={gallery.movies}
+                isLoading={gallery.isLoading}
+                hasError={Boolean(gallery.error)}
+                onEndReached={gallery.loadMore}
+              />
+              <MovieStatus
+                error={gallery.error}
+                isLoading={gallery.isLoading}
+                onRetry={gallery.retry}
+              />
+            </>
           )}
         </Container>
       </div>
