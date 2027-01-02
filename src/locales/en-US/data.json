@@ -200,5 +200,24 @@
         "I left before the credits."
       ]
     }
-  ]
+  ],
+  "trailer": {
+    "taglines": [
+      "This fall",
+      "This summer",
+      "Coming soon",
+      "Only in theaters",
+      "This winter",
+      "This spring",
+      "From a new point of view",
+      "Get ready",
+      "One night changes everything",
+      "The wait is over"
+    ],
+    "starringLabels": [
+      "Starring",
+      "Featuring",
+      "With"
+    ]
+  }
 }

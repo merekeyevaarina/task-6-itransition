@@ -32,6 +32,7 @@ export const localeDataSchema: z.ZodType<LocaleData> = z.strictObject({
   genres: list,
   titleGroups: z.array(titleGroup).min(1),
   reviews: z.array(reviewGroup).min(1),
+  trailer: z.strictObject({ taglines: list, starringLabels: list }),
 });
 
 export function getLocaleData(code: string): LocaleData {

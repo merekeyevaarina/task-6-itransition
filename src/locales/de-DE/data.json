@@ -395,5 +395,24 @@
         "Ich bin vor dem Abspann gegangen."
       ]
     }
-  ]
+  ],
+  "trailer": {
+    "taglines": [
+      "Diesen Herbst",
+      "Diesen Sommer",
+      "Demnächst",
+      "Nur im Kino",
+      "Diesen Winter",
+      "Diesen Frühling",
+      "Aus neuer Sicht",
+      "Macht euch bereit",
+      "Eine Nacht ändert alles",
+      "Das Warten hat ein Ende"
+    ],
+    "starringLabels": [
+      "Mit",
+      "In der Hauptrolle",
+      "Es spielt"
+    ]
+  }
 }

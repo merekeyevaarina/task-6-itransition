@@ -14,4 +14,8 @@ export type LocaleData = {
   genres: string[];
   titleGroups: TitleGroup[];
   reviews: ReviewGroup[];
+  trailer: {
+    taglines: string[];
+    starringLabels: string[];
+  };
 };
