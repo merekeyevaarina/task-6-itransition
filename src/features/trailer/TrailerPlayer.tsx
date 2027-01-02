@@ -6,7 +6,7 @@ import { Button, Ratio, Spinner } from "react-bootstrap";
 import type { Trailer } from "@/types/trailer";
 import { drawFrame, FRAME_HEIGHT, FRAME_WIDTH } from "./drawFrame";
 import { loadClip, releaseClip } from "./loadClip";
-import { getScene } from "./timeline";
+import { getScene, getTransition } from "./timeline";
 
 type TrailerPlayerProps = {
   trailer: Trailer;
@@ -51,9 +51,12 @@ export function TrailerPlayer({ trailer, active }: TrailerPlayerProps) {
       }
 
       const { content } = getScene(trailer, time);
+      const outgoing = getTransition(trailer, time)?.previous.content;
 
       videos.forEach((video, shot) => {
-        if (trailer.shots[shot] !== content) {
+        const current = trailer.shots[shot];
+
+        if (current !== content && current !== outgoing) {
           video.pause();
         } else if (video.paused) {
           video.play().catch(() => {});

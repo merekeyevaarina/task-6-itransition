@@ -1,6 +1,7 @@
 import type { ShotFilter, TextAnimation, Trailer } from "@/types/trailer";
 import { applyFilter } from "./filters";
-import { getScene } from "./timeline";
+import { getScene, getTransition, type Scene } from "./timeline";
+import { drawTransition } from "./transitions";
 
 export const FRAME_WIDTH = 1280;
 export const FRAME_HEIGHT = 720;
@@ -102,14 +103,12 @@ function drawClip(
   );
 }
 
-export function drawFrame(
+function drawScene(
   context: CanvasRenderingContext2D,
   trailer: Trailer,
-  time: number,
-  videos: HTMLVideoElement[] = [],
+  scene: Scene,
+  videos: HTMLVideoElement[],
 ) {
-  const scene = getScene(trailer, time);
-
   context.fillStyle =
     scene.kind === "shot" ? SHOT_COLORS[scene.content.filter] : BACKGROUND;
   context.fillRect(0, 0, FRAME_WIDTH, FRAME_HEIGHT);
@@ -142,4 +141,43 @@ export function drawFrame(
 
   const size = scene.kind === "title" ? 104 : 80;
   drawText(context, { value: text, size, animation }, middle, scene.progress);
+}
+
+const layers: CanvasRenderingContext2D[] = [];
+
+function getLayer(index: number) {
+  if (!layers[index]) {
+    const canvas = document.createElement("canvas");
+    canvas.width = FRAME_WIDTH;
+    canvas.height = FRAME_HEIGHT;
+    layers[index] = canvas.getContext("2d")!;
+  }
+
+  return layers[index];
+}
+
+export function drawFrame(
+  context: CanvasRenderingContext2D,
+  trailer: Trailer,
+  time: number,
+  videos: HTMLVideoElement[] = [],
+) {
+  const transition = getTransition(trailer, time);
+
+  if (!transition) {
+    drawScene(context, trailer, getScene(trailer, time), videos);
+    return;
+  }
+
+  const previous = getLayer(0);
+  const next = getLayer(1);
+  drawScene(previous, trailer, transition.previous, videos);
+  drawScene(next, trailer, transition.next, videos);
+  drawTransition(
+    context,
+    transition.type,
+    previous.canvas,
+    next.canvas,
+    transition.progress,
+  );
 }
