@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Trailer } from "@/types/trailer";
-import { getScene } from "./timeline";
+import { getScene, getTransition } from "./timeline";
 
 const text = (value: string, duration: number) => ({
   text: value,
@@ -52,5 +52,29 @@ describe("getScene", () => {
       kind: "title",
       progress: 1,
     });
+  });
+});
+
+describe("getTransition", () => {
+  it("enters the first shot from the intro", () => {
+    expect(getTransition(trailer, 1.7)).toMatchObject({
+      type: "fade",
+      previous: { kind: "intro", progress: 1 },
+      next: { kind: "shot" },
+    });
+    expect(getTransition(trailer, 1.7)?.progress).toBeCloseTo(0.5, 5);
+  });
+
+  it("enters the next shot from the previous one", () => {
+    expect(getTransition(trailer, 3.5)).toMatchObject({
+      type: "flash",
+      progress: 0,
+      previous: { content: { clip: 1 } },
+      next: { content: { clip: 2 } },
+    });
+  });
+
+  it.each([0, 2, 3, 5.5, 6.5])("has no transition at %d seconds", (time) => {
+    expect(getTransition(trailer, time)).toBeNull();
   });
 });
