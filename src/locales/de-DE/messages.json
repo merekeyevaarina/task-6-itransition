@@ -21,6 +21,7 @@
     "nextPage": "Nächste Seite",
     "loading": "Filme werden geladen",
     "loadError": "Die Filme konnten nicht geladen werden",
+    "play": "Trailer abspielen",
     "retry": "Erneut versuchen"
   },
   "errors": {
