@@ -3,11 +3,12 @@
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { Button, Card, Collapse } from "react-bootstrap";
-import type { Movie } from "@/types/movie";
+import { TrailerPlayer } from "@/features/trailer/TrailerPlayer";
+import type { GeneratedMovie } from "@/types/generation";
 import { MovieReviews } from "./MovieReviews";
 
 type MovieProps = {
-  movie: Movie;
+  movie: GeneratedMovie;
 };
 
 export function MovieCard({ movie }: MovieProps) {
@@ -35,6 +36,9 @@ export function MovieCard({ movie }: MovieProps) {
         <Collapse in={open} mountOnEnter>
           <div>
             <div className="pt-2">
+              <div className="mb-3">
+                <TrailerPlayer trailer={movie.trailer} active={open} />
+              </div>
               <MovieReviews movie={movie} />
             </div>
           </div>

@@ -1,5 +1,5 @@
 import type { GenerationError } from "@/types/generation";
-import type { Movie } from "@/types/movie";
+import type { GeneratedMovie } from "@/types/generation";
 import type { Settings } from "@/types/settings";
 
 export class MoviesRequestError extends Error {
@@ -23,7 +23,7 @@ export function moviesUrl(
   return `/api/movies?${params}`;
 }
 
-export async function fetchMovies(url: string): Promise<Movie[]> {
+export async function fetchMovies(url: string): Promise<GeneratedMovie[]> {
   const response = await fetch(url);
 
   if (response.status === 400) {
@@ -35,6 +35,6 @@ export async function fetchMovies(url: string): Promise<Movie[]> {
     throw new MoviesRequestError();
   }
 
-  const { movies }: { movies: Movie[] } = await response.json();
+  const { movies }: { movies: GeneratedMovie[] } = await response.json();
   return movies;
 }

@@ -2,12 +2,13 @@
 
 import { useTranslations } from "next-intl";
 import { Fragment, useState } from "react";
-import { Collapse, Table } from "react-bootstrap";
-import type { Movie } from "@/types/movie";
+import { Col, Collapse, Row, Table } from "react-bootstrap";
+import { TrailerPlayer } from "@/features/trailer/TrailerPlayer";
+import type { GeneratedMovie } from "@/types/generation";
 import { MovieReviews } from "./MovieReviews";
 
 type MovieTableProps = {
-  movies: Movie[];
+  movies: GeneratedMovie[];
   isLoading: boolean;
 };
 
@@ -62,9 +63,17 @@ export function MovieTable({ movies, isLoading }: MovieTableProps) {
               <td colSpan={5} className="p-0 border-0">
                 <Collapse in={expanded === movie.index} mountOnEnter>
                   <div>
-                    <div className="p-3 border-bottom">
-                      <MovieReviews movie={movie} />
-                    </div>
+                    <Row className="g-3 p-3 m-0 border-bottom">
+                      <Col lg={6}>
+                        <TrailerPlayer
+                          trailer={movie.trailer}
+                          active={expanded === movie.index}
+                        />
+                      </Col>
+                      <Col lg={6}>
+                        <MovieReviews movie={movie} />
+                      </Col>
+                    </Row>
                   </div>
                 </Collapse>
               </td>

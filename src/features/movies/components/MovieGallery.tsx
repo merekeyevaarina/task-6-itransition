@@ -1,11 +1,11 @@
 import { useTranslations } from "next-intl";
 import { useEffect, useRef } from "react";
 import { Col, Row } from "react-bootstrap";
-import type { Movie } from "@/types/movie";
+import type { GeneratedMovie } from "@/types/generation";
 import { MovieCard } from "./MovieCard";
 
 type MovieGalleryProps = {
-  movies: Movie[];
+  movies: GeneratedMovie[];
   isLoading: boolean;
   hasError: boolean;
   onEndReached: () => void;
