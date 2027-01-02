@@ -1,4 +1,5 @@
 import type { ShotFilter, TextAnimation, Trailer } from "@/types/trailer";
+import { applyFilter } from "./filters";
 import { getScene } from "./timeline";
 
 export const FRAME_WIDTH = 1280;
@@ -120,6 +121,7 @@ export function drawFrame(
       drawClip(context, video, scene.content.zoom);
     }
 
+    applyFilter(context, scene.content.filter);
     return;
   }
 
