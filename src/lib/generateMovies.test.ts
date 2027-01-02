@@ -20,6 +20,7 @@ const content = (movies: GeneratedMovie[]) => ({
   titles: movies.map((movie) => movie.title),
   actors: movies.map((movie) => movie.actors),
   texts: movies.map((movie) => movie.reviews.map((review) => review.text)),
+  trailers: movies.map((movie) => movie.trailer),
 });
 
 describe("generateMovies", () => {
@@ -32,13 +33,14 @@ describe("generateMovies", () => {
     { seed: "43" },
     { page: 2 },
     { locale: "de-DE" },
-  ])("changes titles, actors and reviews with %o", (changes) => {
+  ])("changes titles, actors, reviews and trailers with %o", (changes) => {
     const original = content(generate());
     const changed = content(generate(changes));
 
     expect(changed.titles).not.toEqual(original.titles);
     expect(changed.actors).not.toEqual(original.actors);
     expect(changed.texts).not.toEqual(original.texts);
+    expect(changed.trailers).not.toEqual(original.trailers);
   });
 
   it("changes only likes when likes change", () => {
