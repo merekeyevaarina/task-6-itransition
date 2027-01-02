@@ -1,4 +1,5 @@
 import type { Movie } from "@/types/movie";
+import type { Trailer } from "@/types/trailer";
 
 export type GenerationRequest = {
   locale: string;
@@ -10,6 +11,7 @@ export type GenerationRequest = {
 
 export type GeneratedMovie = Movie & {
   trailerSeed: number;
+  trailer: Trailer;
 };
 
 export type GenerationError = {
