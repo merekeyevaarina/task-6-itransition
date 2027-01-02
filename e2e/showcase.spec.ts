@@ -60,6 +60,24 @@ test("expands a row with likes and reviews", async ({ page }) => {
   await expect(page.locator("tbody li:visible")).toHaveCount(0);
 });
 
+test("plays the trailer of a movie", async ({ page }) => {
+  const title = await firstTitle(page).innerText();
+  const row = rows(page).first();
+  const play = page.getByRole("button", { name: "Play trailer" });
+
+  await row.click();
+  await expect(page.getByRole("img", { name: title })).toBeVisible();
+
+  await play.click();
+  await expect(play).toHaveCount(0);
+  await expect(play).toBeVisible({ timeout: 12_000 });
+
+  await play.click();
+  await row.click();
+  await row.click();
+  await expect(play).toBeVisible({ timeout: 2_000 });
+});
+
 test("keeps the titles when likes and reviews change", async ({ page }) => {
   const title = await firstTitle(page).innerText();
 
