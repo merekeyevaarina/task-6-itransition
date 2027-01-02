@@ -84,10 +84,28 @@ function drawText(
   context.restore();
 }
 
+function drawClip(
+  context: CanvasRenderingContext2D,
+  video: HTMLVideoElement,
+  zoom: number,
+) {
+  const width = FRAME_WIDTH * zoom;
+  const height = FRAME_HEIGHT * zoom;
+
+  context.drawImage(
+    video,
+    (FRAME_WIDTH - width) / 2,
+    (FRAME_HEIGHT - height) / 2,
+    width,
+    height,
+  );
+}
+
 export function drawFrame(
   context: CanvasRenderingContext2D,
   trailer: Trailer,
   time: number,
+  videos: HTMLVideoElement[] = [],
 ) {
   const scene = getScene(trailer, time);
 
@@ -96,6 +114,12 @@ export function drawFrame(
   context.fillRect(0, 0, FRAME_WIDTH, FRAME_HEIGHT);
 
   if (scene.kind === "shot") {
+    const video = videos[trailer.shots.indexOf(scene.content)];
+
+    if (video && video.readyState >= video.HAVE_CURRENT_DATA) {
+      drawClip(context, video, scene.content.zoom);
+    }
+
     return;
   }
 

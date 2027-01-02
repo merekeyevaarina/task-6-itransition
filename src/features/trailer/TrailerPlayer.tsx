@@ -2,9 +2,11 @@
 
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
-import { Button, Ratio } from "react-bootstrap";
+import { Button, Ratio, Spinner } from "react-bootstrap";
 import type { Trailer } from "@/types/trailer";
 import { drawFrame, FRAME_HEIGHT, FRAME_WIDTH } from "./drawFrame";
+import { loadClip, releaseClip } from "./loadClip";
+import { getScene } from "./timeline";
 
 type TrailerPlayerProps = {
   trailer: Trailer;
@@ -14,10 +16,11 @@ type TrailerPlayerProps = {
 export function TrailerPlayer({ trailer, active }: TrailerPlayerProps) {
   const t = useTranslations("ui");
   const canvas = useRef<HTMLCanvasElement>(null);
-  const [playing, setPlaying] = useState(false);
+  const [status, setStatus] = useState<"idle" | "loading" | "playing">("idle");
+  const playing = status !== "idle";
 
   if (playing && !active) {
-    setPlaying(false);
+    setStatus("idle");
   }
 
   useEffect(() => {
@@ -32,21 +35,47 @@ export function TrailerPlayer({ trailer, active }: TrailerPlayerProps) {
       return;
     }
 
+    const clips = trailer.shots.map(loadClip);
+    const videos = clips.map(({ video }) => video);
+    let cancelled = false;
+    let frame = 0;
     let start: number | undefined;
-    let frame = requestAnimationFrame(function step(now) {
+
+    function step(context: CanvasRenderingContext2D, now: number) {
       start ??= now;
       const time = (now - start) / 1000;
 
       if (time >= trailer.duration) {
-        setPlaying(false);
+        setStatus("idle");
         return;
       }
 
-      drawFrame(context, trailer, time);
-      frame = requestAnimationFrame(step);
+      const { content } = getScene(trailer, time);
+
+      videos.forEach((video, shot) => {
+        if (trailer.shots[shot] !== content) {
+          video.pause();
+        } else if (video.paused) {
+          video.play().catch(() => {});
+        }
+      });
+
+      drawFrame(context, trailer, time, videos);
+      frame = requestAnimationFrame((next) => step(context, next));
+    }
+
+    Promise.all(clips.map(({ ready }) => ready)).then(() => {
+      if (!cancelled) {
+        setStatus("playing");
+        frame = requestAnimationFrame((now) => step(context, now));
+      }
     });
 
-    return () => cancelAnimationFrame(frame);
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(frame);
+      videos.forEach(releaseClip);
+    };
   }, [playing, trailer]);
 
   return (
@@ -65,10 +94,16 @@ export function TrailerPlayer({ trailer, active }: TrailerPlayerProps) {
             variant="light"
             size="sm"
             className="position-absolute bottom-0 start-50 translate-middle-x mb-2 text-nowrap"
-            onClick={() => setPlaying(true)}
+            onClick={() => setStatus("loading")}
           >
             ▶ {t("play")}
           </Button>
+        )}
+        {status === "loading" && (
+          <Spinner
+            variant="light"
+            className="position-absolute top-50 start-50"
+          />
         )}
       </div>
     </Ratio>
